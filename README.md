@@ -1,6 +1,14 @@
 # Blue Marble for Civilization IV (a copy to keep it available)
 
-**This is not my work.** Blue Marble was made by **Kai Fiebach ("ColdFever")**. I only keep an unchanged copy here, so that it stays easy to get.
+**I am NOT the original author or owner of Blue Marble.** This is not my work; I share it here with the blessing of its author, Kai Fiebach.
+
+I only keep an unchanged copy here, so that it stays easy to get. Blue Marble for Civilization IV was made by **Kai Fiebach ("ColdFever")** based on images of the NASA Blue Marble Project (images free of charge for non-commercial purposes):
+
+> **The Blue Marble Project**
+>
+> NASA's Blue Marble project presents freely available photorealistic maps of our planet Earth. Since the seventies earth observation satellites have recorded data of our atmosphere, the oceans, and the land surface to improve our understanding of the Earth as a system. These datasets are usually not publicly accessible, and they are only available as scientific file types. Therefore, the Blue Marble project produces high resolution maps in false-color and true-color formats from the scientific satellite data. This allows the user to become a discoverer and to investigate our planet from space. With these products we would like to stimulate the public interest for matters of the environment and express the importance of unmanned satellite missions carried out by the NASA and other space organizations.
+>
+> https://science.nasa.gov/earth/earth-observatory/collections/blue-marble/
 
 Blue Marble gives Sid Meier's Civilization IV, Warlords and Beyond the Sword a new look: ground and sea based on NASA's Blue Marble pictures of the Earth, and new leaders, backgrounds, fonts, colours and cursors. Version 4.50 is from 30 November 2008.
 
@@ -29,9 +37,9 @@ The author's terms, from the page above and from the installer:
 
 So nothing here is changed, sold or repacked. The Mac zip has no licence text of its own; I take it to be under the same terms. The full text is in [LICENCE.txt](LICENCE.txt).
 
-## If you are the author
+## With the author's blessing
 
-Blue Marble is yours. If you want this copy changed, handed over to you or taken down, [open an issue](../../issues) and I will do it.
+Kai Fiebach gave this copy his blessing in December 2026, and suggested the text about NASA at the top. Blue Marble stays his: if he wants this copy changed, handed over to him or taken down, [open an issue](../../issues) and I will do it.
 
 ## Why this copy exists
 

@@ -1,0 +1,2 @@
+4c0bcb365bcc9eaa651d71ace69a8682994b9fe64f6e8dcbd2285f84445b8192  CivBlueMarble.zip
+84efd984afc890c70eeee3215137c3ab6309ac0ec19e3470f5a123af1b03f6be  CivBlueMarbleHighRes.zip

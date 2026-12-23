@@ -1,0 +1,6 @@
+Blue Marble 4.50 for Civilization IV, by Kai Fiebach (ColdFever).
+The text below is the author's, copied from the installer's own "about" text.
+
+License: You are free to distribute, install and use this software for non-commercial purposes as long as it is kept 100% free of charge and unmodified in any way. Any commercial use requires permission.
+
+Disclaimer: this package is provided "as is" and without any express or implied warranties, including, without limitation, the implied warranties of merchantability and fitness for a particular purpose.
